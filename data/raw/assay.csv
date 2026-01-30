@@ -1,0 +1,4 @@
+assay_id,specimen_id,assay_type
+ASSAY_001,SPEC_001,WGS
+ASSAY_002,SPEC_002,RNA-Seq
+ASSAY_003,SPEC_999,WXS

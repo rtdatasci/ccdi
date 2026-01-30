@@ -1,0 +1,6 @@
+subject_id,diagnosis,age_at_diagnosis,sex
+SUBJ_001,Ewing Sarcoma,12.0,Male
+SUBJ_002,Osteosarcoma,15.0,female
+SUBJ_003,Neuroblastoma,,M
+SUBJ_004,Ewing Sarcoma,8.0,F
+SUBJ_001,Duplicate Entry,12.0,Male

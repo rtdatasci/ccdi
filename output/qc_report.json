@@ -1,0 +1,34 @@
+[
+  {
+    "check": "Clinical Duplication",
+    "status": "FAIL",
+    "message": "Duplicate subject_ids found: ['SUBJ_001']"
+  },
+  {
+    "check": "Clinical Completeness",
+    "status": "FAIL",
+    "message": "Missing required values in: ['age_at_diagnosis']"
+  },
+  {
+    "check": "Biospecimen Completeness",
+    "status": "PASS"
+  },
+  {
+    "check": "Assay Completeness",
+    "status": "PASS"
+  },
+  {
+    "check": "Clinical Sex Permissible Values",
+    "status": "PASS"
+  },
+  {
+    "check": "Biospecimen-Clinical Link",
+    "status": "FAIL",
+    "message": "Specimens found for unknown subjects: ['SUBJ_005']"
+  },
+  {
+    "check": "Assay-Biospecimen Link",
+    "status": "FAIL",
+    "message": "Assays found for unknown specimens: ['SPEC_999']"
+  }
+]

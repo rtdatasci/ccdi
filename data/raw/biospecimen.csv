@@ -1,0 +1,5 @@
+specimen_id,subject_id,specimen_type
+SPEC_001,SUBJ_001,Tumor
+SPEC_002,SUBJ_002,Blood
+SPEC_003,SUBJ_003,Bone Marrow
+SPEC_004,SUBJ_005,Tumor

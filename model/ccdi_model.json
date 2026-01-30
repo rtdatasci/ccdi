@@ -1,0 +1,16 @@
+{
+  "definitions": {
+    "clinical": {
+      "required_fields": ["subject_id", "diagnosis", "age_at_diagnosis", "sex"],
+      "sex": ["Male", "Female", "Unknown"]
+    },
+    "biospecimen": {
+      "required_fields": ["specimen_id", "subject_id", "specimen_type"],
+      "specimen_type": ["Blood", "Bone Marrow", "Tumor"]
+    },
+    "assay": {
+      "required_fields": ["assay_id", "specimen_id", "assay_type"],
+      "assay_type": ["WGS", "WXS", "RNA-Seq"]
+    }
+  }
+}
